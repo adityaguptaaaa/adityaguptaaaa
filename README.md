@@ -17,6 +17,16 @@ I'm a passionate and enthusiastic **Full-Stack Developer** with a strong foundat
 
 ## 💻 Projects  
 
+ [Resume Automator](https://github.com/adityaguptaaaa/ResumeAutomator-Frontend)
+
+An evidence-first career workspace for resume tailoring, saved job targets, application tracking, outreach, interview practice, and analytics.
+
+- **Frontend:** [ResumeAutomator-Frontend](https://github.com/adityaguptaaaa/ResumeAutomator-Frontend)
+- **Backend:** [ResumeAutomator-Backend](https://github.com/adityaguptaaaa/ResumeAutomator-Backend/tree/main)
+- **Live app:** [resume-automator-frontend.vercel.app](https://resume-automator-frontend.vercel.app/)
+
+The product is designed to avoid fabricated claims and black-box resume scoring. AI suggestions stay reviewable and are grounded in job-description and resume evidence.
+
 ### 🔊 Portable Voice Assistant  
 A battery-powered, AI-driven voice assistant built with an ESP32 microcontroller.  
 **Tech Stack:** ESP32, Deepgram API, Gemini API  
@@ -29,11 +39,6 @@ A secure and user-friendly web platform for donating and distributing surplus me
 
 ---
 
-### 🌦️ Weather Forecasting System  
-A responsive real-time weather forecasting app that fetches and displays accurate weather data using APIs.  
-**Tech Stack:** HTML, CSS, JavaScript, REST APIs  
-
----
 
 ## 💼 Professional Experience  
 
